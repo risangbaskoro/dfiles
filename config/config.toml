@@ -10,3 +10,4 @@ node = "26"
 "~/.config/btop" = { mode = "track" }
 "~/.config/hypr" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
+"~/.config/nvim" = { mode = "track" }
