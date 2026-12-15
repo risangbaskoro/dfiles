@@ -3,6 +3,7 @@ builtin = "history-watch"
 
 [tools]
 node = "26"
+python = "latest"
 
 [dotfiles]
 "~/.bash_profile" = { mode = "track" }
