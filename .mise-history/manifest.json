@@ -26,7 +26,25 @@
       "variants": []
     },
     {
+      "path": "home/.config/chromium-flags.conf",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/hypr",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/hyprland-mimeapps.list",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/mimeapps.list",
       "autosave": true,
       "encrypt": false,
       "variants": []
@@ -42,9 +60,23 @@
       "autosave": true,
       "encrypt": false,
       "variants": []
+    },
+    {
+      "path": "home/.config/user-dirs.dirs",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
+      "path": "home/.config/xdg-terminals.list",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
     }
   ],
   "exclude": [],
   "recipients": [],
-  "permissions": {}
+  "permissions": {
+    "home/.config/user-dirs.dirs": 384
+  }
 }
