@@ -1,0 +1,7 @@
+[tools]
+node = "26"
+
+[dotfiles]
+"~/.bashrc" = { mode = "track" }
+"~/.config/hypr" = { mode = "track" }
+"~/.config/mise" = { mode = "track" }
