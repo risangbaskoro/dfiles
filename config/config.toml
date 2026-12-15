@@ -7,7 +7,6 @@ python = "latest"
 
 [dotfiles]
 "~/.bash_profile" = { mode = "track" }
-"~/.bashrc" = { mode = "track" }
 "~/.config/btop" = { mode = "track" }
 "~/.config/chromium-flags.conf" = { mode = "track" }
 "~/.config/hypr" = { mode = "track" }
