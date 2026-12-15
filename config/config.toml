@@ -2,6 +2,7 @@
 node = "26"
 
 [dotfiles]
+"~/.bash_profile" = { mode = "track" }
 "~/.bashrc" = { mode = "track" }
 "~/.config/hypr" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
