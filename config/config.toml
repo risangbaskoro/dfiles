@@ -11,3 +11,4 @@ node = "26"
 "~/.config/hypr" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
 "~/.config/nvim" = { mode = "track" }
+"~/.config/starship.toml" = { mode = "track" }
