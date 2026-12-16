@@ -4,7 +4,7 @@
 -- See current bindings and descriptions:
 --   omarchy menu keybindings --print
 
-hl.unbind("SUPER + SHIFT + A")
+-- hl.unbind("SUPER + SHIFT + A")
 
 -- o.rebind("SUPER + SHIFT + SLASH", "Passwords", "bitwarden")
 
