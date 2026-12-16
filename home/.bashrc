@@ -8,3 +8,5 @@
 # All the default Omarchy aliases and functions
 source "$OMARCHY_PATH/default/bash/rc"
 
+# Load cloudflare CLI completions if present
+[[ -f ~/.config/cloudflare/completions/cf.bash ]] && source ~/.config/cloudflare/completions/cf.bash
