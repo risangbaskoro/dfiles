@@ -16,6 +16,7 @@ python = "latest"
 "~/.config/mimeapps.list" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
 "~/.config/nvim" = { mode = "track" }
+"~/.config/personal-chromium.json" = { mode = "track" }
 "~/.config/starship.toml" = { mode = "track" }
 "~/.config/user-dirs.dirs" = { mode = "track" }
 "~/.config/xdg-terminals.list" = { mode = "track" }
