@@ -41,12 +41,12 @@ local LAPTOP_MONITOR = "eDP-1"
 
 hl.monitor({
 	output = EXTERNAL_MONITOR,
-	position = "auto-center-up",
+	position = "auto-",
 	scale = 1,
 })
 
 hl.monitor({
 	output = LAPTOP_MONITOR,
-	position = "auto-center-down",
+	position = "auto-right",
 	scale = 1.25,
 })
